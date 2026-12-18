@@ -6,6 +6,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/rizkinabil/LeetCode-Practice/tree/master/0014-longest-common-prefix) |
 | [0948-bag-of-tokens](https://github.com/rizkinabil/LeetCode-Practice/tree/master/0948-bag-of-tokens) |
 ## Two Pointers
 |  |
@@ -39,4 +40,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/rizkinabil/LeetCode-Practice/tree/master/0009-palindrome-number) |
+## String
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/rizkinabil/LeetCode-Practice/tree/master/0014-longest-common-prefix) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/rizkinabil/LeetCode-Practice/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
